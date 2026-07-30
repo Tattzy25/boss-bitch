@@ -58,15 +58,15 @@
 			"bucket_name": "imagination"
 		}
 	],
-	"worker_loaders": [
-		{
-			"binding": "dynamic boss"
-		}
-	],
 	"d1_databases": [
 		{
 			"binding": "MY_DB",
 			"database_id": "00a00a6a-a859-4e09-9655-44e5d1307b60"
+		}
+	],
+	"worker_loaders": [
+		{
+			"binding": "dynamic boss"
 		}
 	]
 	/**
