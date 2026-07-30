@@ -41,7 +41,34 @@
 	"observability": {
 		"enabled": true
 	},
-	"upload_source_maps": true
+	"upload_source_maps": true,
+	"routes": [
+		{
+			"pattern": "boss-bitch.tattty.com",
+			"zone_name": "tattty.com",
+			"custom_domain": true,
+			"enabled": true,
+			"previews_enabled": false
+		}
+	],
+	"preview_urls": false,
+	"r2_buckets": [
+		{
+			"binding": "boss-variable",
+			"bucket_name": "imagination"
+		}
+	],
+	"worker_loaders": [
+		{
+			"binding": "dynamic boss"
+		}
+	],
+	"d1_databases": [
+		{
+			"binding": "MY_DB",
+			"database_id": "00a00a6a-a859-4e09-9655-44e5d1307b60"
+		}
+	]
 	/**
 	 * Smart Placement
 	 * https://developers.cloudflare.com/workers/configuration/smart-placement/#smart-placement
